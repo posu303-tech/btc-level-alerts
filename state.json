@@ -7,16 +7,16 @@
       "guard": null
     },
     "L2": {
-      "state": "idle",
-      "last_candle": 1797638399999,
-      "triggered_at": 1793134735299
+      "state": "triggered",
+      "last_candle": 1797652799999,
+      "triggered_at": 1797657284913
     },
     "S1": {
       "state": "idle"
     },
     "S2": {
       "state": "idle",
-      "last_candle": 1797638399999,
+      "last_candle": 1797652799999,
       "triggered_at": 1793262972190
     }
   },
