@@ -8,7 +8,7 @@
     },
     "L2": {
       "state": "triggered",
-      "last_candle": 1798228799999,
+      "last_candle": 1798243199999,
       "triggered_at": 1797657284913
     },
     "S1": {
@@ -16,9 +16,9 @@
     },
     "S2": {
       "state": "triggered",
-      "last_candle": 1798228799999,
+      "last_candle": 1798243199999,
       "triggered_at": 1797833361071
     }
   },
-  "day": 20811
+  "day": 20812
 }
